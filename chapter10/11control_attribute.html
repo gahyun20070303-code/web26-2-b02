@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Basic</title>
+    <script>
+        //이벤트를 연결합니다.
+        window.onload = function () {
+
+            //변수를 선언
+            let image = document.getElementById('image');
+
+            //속성을 변경
+            image.src = 'https://placehold.co/300x200';
+
+            //문서 객체를 선택
+            let divs = document.querySelectorAll('div');
+
+            for (let i = 0; i < divs.length; i++) {
+
+                //변수 선언
+                let div = divs[i];
+
+                //스타일을 적용
+                div.style.height = '2px';
+                div.style.background = 'rgb(' + i + ',' + i + ',' + i + ')';
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <img id="image">
+
+    <hr>
+    <h2>03문서 객체 조작</h2>
+    <ol>
+        <li>글자 조작</li>
+        <li>스타일 조작</li>
+        <li><b>속성 조작</b></li>
+    </ol>
+
+    <p>
+        .3-1 img태그 속성 조작하기
+        .3-2 body태그 속성 조작하기
+    </p>
+
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+
+</body>
+
+</html>
